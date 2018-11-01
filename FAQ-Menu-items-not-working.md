@@ -1,5 +1,5 @@
 ### Problem:
-When click anything on TSVN menu it does nothing, no error, no action, nothing or you get a "Missing Solution Directory Location" error. If I click TSVN and then click the sub TSVN menu I can get some of those operations to work. 
+When click anything on TSVN menu it does nothing, no error, no action, nothing, "Missing Solution Directory Location" or "Missing Working Copy Root Path" error. 
 
 ### Documentation:
 
