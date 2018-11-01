@@ -1,5 +1,5 @@
 ### Problem:
-When click anything on TSVN menu it does nothing, no error, no action, nothing. If I click TSVN and then click the sub TSVN menu I can get some of those operations to work. 
+When click anything on TSVN menu it does nothing, no error, no action, nothing or you get a "Missing Solution Directory Location" error. If I click TSVN and then click the sub TSVN menu I can get some of those operations to work. 
 
 ### Solution:
 
@@ -11,12 +11,17 @@ Did you install TortoiseSVN with the client tools?
 
 If not, reinstall/modify TortoiseSVN and restart Visual Studio
 
-**Debug build**
+### Documentation:
 
-If the above solution does not solve the problem, please install a debug build of TSVN: [Download](https://github.com/sboulema/TSVN/releases/tag/v3.8-beta.1)
+In order for TSVN to work it needs to know the 'Working Copy Root Path' from which all svn command will be executed. The TSVN will try to automatically determine the path or you can set it manually.
 
-This build will show more logging:
+Automatic:
 
-![debug](https://camo.githubusercontent.com/53ec95a331cfcfa064b0d284128b177b502c782c/687474703a2f2f692e696d6775722e636f6d2f387149515532742e706e67)
+- Get the path of the current opened file or solution
+- Call 'svn info' from that directory
+- Parse the value of the 'Working Copy Root Path' line
 
-Please create an issue with this logging info, so I can better debug your issue.
+Manual:
+
+- Set the path via TSVN -> Windows -> Options
+- Manually set value will override any automatically determined path
