@@ -20,7 +20,8 @@ Manual:
 
 **TSVN**
 
-Verify the 'Working Copy Root Path' is correctly set.
+- Verify the 'Working Copy Root Path' is correctly set
+- Verify the path set is local and absolute
 
 **TortoiseSVN**
 
