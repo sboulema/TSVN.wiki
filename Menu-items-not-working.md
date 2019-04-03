@@ -18,12 +18,12 @@ Manual:
 
 ### Solution:
 
-**TSVN**
+### TSVN
 
 - Verify the 'Working Copy Root Path' is correctly set
 - Verify the path set is local and absolute
 
-**TortoiseSVN**
+### TortoiseSVN
 
 Did you install TortoiseSVN with the client tools?
 
@@ -31,6 +31,6 @@ Did you install TortoiseSVN with the client tools?
 
 If not, reinstall/modify TortoiseSVN and restart Visual Studio
 
-**SVN**
+### SVN
 
 Check that 'svn info' returns the correct 'Working Copy Root Path'
