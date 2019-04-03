@@ -12,6 +12,7 @@ Alternatives:
 
 Documentation:
 - [Source Control Integration](https://docs.microsoft.com/en-us/visualstudio/extensibility/internals/source-control?view=vs-2017) 
+- [Glyph Control](https://docs.microsoft.com/en-us/visualstudio/extensibility/internals/glyph-control-source-control-vspackage?view=vs-2019)
 
 
 
