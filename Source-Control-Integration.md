@@ -4,7 +4,7 @@ A much requested feature is to have TSVN show status icons in the solution explo
 
 Although it is possible it would require a major rewrite of the extension and it moves away from using TortoiseSVN which is the purpose of the extension.
 
-Currently there are no plans to implement the source control integration in TSVN.
+Currently there are no plans to implement the source control integration in TSVN. Any work done on implementing this feature can be tracked here: [#51 Implementing Source Control Provider](https://github.com/sboulema/TSVN/issues/51)
 
 Alternatives:
 - [AnkhSVN](https://ankhsvn.open.collab.net/)
