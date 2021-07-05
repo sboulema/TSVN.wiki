@@ -9,6 +9,7 @@ Currently there are no plans to implement the source control integration in TSVN
 Alternatives:
 - [AnkhSVN](https://ankhsvn.open.collab.net/)
 - [VisualSVN](https://www.visualsvn.com/visualsvn/)
+- [SmartSVN](https://www.smartsvn.com)
 
 Documentation:
 - [Source Control Integration](https://docs.microsoft.com/en-us/visualstudio/extensibility/internals/source-control?view=vs-2017) 
