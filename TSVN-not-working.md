@@ -35,3 +35,5 @@ Manual:
 
 - Set the path via TSVN -> Windows -> Options
 - Manually set value will override any automatically determined path
+
+![Options](https://i.imgur.com/tJDmfHp.png)
