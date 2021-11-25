@@ -28,8 +28,8 @@ In order for TSVN to work it needs to know the 'Working Copy Root Path' from whi
 Automatic:
 
 - Get the path of the current opened file or solution
-- Call 'svn info' from that directory
-- Parse the value of the 'Working Copy Root Path' line
+- Call 'svn info --show-item wc-root' from that directory
+- Use the returned value
 
 Manual:
 
