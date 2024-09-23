@@ -13,7 +13,7 @@
 
 Did you install TortoiseSVN with the client tools?
 
-![Client tools](https://i.stack.imgur.com/31I6E.jpg)
+![Client tools](https://i.sstatic.net/31I6E.jpg)
 
 If not, reinstall/modify TortoiseSVN and restart Visual Studio
 
